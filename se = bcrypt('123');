@@ -1,0 +1,9 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#6238
+    [34mid[39m: [35m2[39m,
+    [34mnom[39m: "[32memploye[39m",
+    #[33mmot_de_passe[39m: "[32m$2y$12$pL6ZsXgJmAXiSwgEn/IwreYIFX/vteukChIQWoIXhXKeymyqKOG6K[39m",
+    [34mrole[39m: "[32memploye[39m",
+    [34mcreated_at[39m: "[32m2025-06-28 09:50:11[39m",
+    [34mupdated_at[39m: "[32m2025-06-28 09:50:11[39m",
+  }
+
